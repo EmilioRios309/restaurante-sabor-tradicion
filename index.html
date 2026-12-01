@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos requeridos para SEO y optimización en motores de búsqueda [1] -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Author" content="Equipo de Desarrollo - Programación Web">
+    <meta name="description" content="Menú digital, promociones, paquetes y galería del restaurante Sabor & Tradición.">
+    <title>Menú Digital - Sabor & Tradición</title>
+    
+    <!-- Vinculación de la hoja de estilos externa -->
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+
+    <!-- Encabezado de página con logo, título y navegación con saltos internos [1] -->
+    <header id="encabezado">
+        <section class="logo">
+            <img src="imagenes/johnny.jpg" alt="Logo del restaurante Sabor & Tradición">
+        </section>
+        <h1>Sabor & Tradición</h1>
+        <nav id="navegacion">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#promociones">Promociones</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenedor principal de secciones -->
+    <main id="contenedor-principal">
+
+        <!-- SECCIÓN 1: Página Principal [1, 3] -->
+        <section id="inicio" class="seccion-inicio">
+            <h2>Bienvenidos a Nuestro Restaurante</h2>
+            <p>Conoce nuestra amplia oferta gastronómica, elaborada con los ingredientes más frescos y la mejor calidad culinaria.</p>
+        </section>
+
+        <!-- SECCIÓN 2: Menú de Comida por Categorías [1, 3] -->
+        <section id="menu" class="seccion-menu">
+            <h2>Nuestro Menú</h2>
+
+            <!-- Categoría 1: Platos Principales [1] -->
+            <article class="categoria-menu">
+                <h3>Platos Principales</h3>
+                <div class="contenedor-tarjetas">
+                    <!-- Platillo 1: Incluye imagen, descripción, tamaños y precio [3] -->
+                    <article class="tarjeta-platillo">
+                        <img src="imagenes/cazador.jpg" alt="Corte de carne a la parrilla">
+                        <h4>Corte Ribeye a la Parrilla</h4>
+                        <p>Jugoso corte de carne magra acompañado de vegetales frescos al vapor.</p>
+                        <span class="tamanos"><strong>Tamaños:</strong> Chico, Mediano, Grande</span>
+                        <p class="precio">Precio: $250.00 MXN</p>
+                    </article>
+
+                    <!-- Platillo 2 [3] -->
+                    <article class="tarjeta-platillo">
+                        <img src="imagenes/blood.jpg" alt="Pasta Alfredo gourmet">
+                        <h4>Pasta Alfredo con Pollo</h4>
+                        <p>Pasta artesanal bañada en salsa cremosa de quesos y finas hierbas.</p>
+                        <span class="tamanos"><strong>Tamaños:</strong> Chico, Mediano, Grande</span>
+                        <p class="precio">Precio: $180.00 MXN</p>
+                    </article>
+                </div>
+            </article>
+
+            <!-- Categoría 2: Bebidas [1] -->
+            <article class="categoria-menu">
+                <h3>Bebidas</h3>
+                <div class="contenedor-tarjetas">
+                    <article class="tarjeta-platillo">
+                        <img src="imagenes/amigdala.jpg" alt="Limonada artesanal con menta">
+                        <h4>Limonada con Menta</h4>
+                        <p>Bebida natural preparada con limones seleccionados y hojas frescas.</p>
+                        <span class="tamanos"><strong>Tamaños:</strong> Chico, Mediano, Grande</span>
+                        <p class="precio">Precio: $45.00 MXN</p>
+                    </article>
+                </div>
+            </article>
+
+            <!-- Categoría 3: Postres [1] -->
+            <article class="categoria-menu">
+                <h3>Postres</h3>
+                <div class="contenedor-tarjetas">
+                    <article class="tarjeta-platillo">
+                        <img src="imagenes/borne.jpg" alt="Fondant de chocolate">
+                        <h4>Pastel Fondant de Chocolate</h4>
+                        <p>Bizcocho de chocolate amargo con centro líquido y helado de vainilla.</p>
+                        <span class="tamanos"><strong>Tamaños:</strong> Chico, Mediano, Grande</span>
+                        <p class="precio">Precio: $85.00 MXN</p>
+                    </article>
+                </div>
+            </article>
+
+            <!-- Categoría 4: Paquetes [1] -->
+            <article class="categoria-menu">
+                <h3>Paquetes Especiales</h3>
+                <div class="contenedor-tarjetas">
+                    <article class="tarjeta-platillo">
+                        <img src="imagenes/johnny.jpg" alt="Paquete familiar gourmet">
+                        <h4>Paquete Gourmet Familiar</h4>
+                        <p>Incluye 2 platos principales, 2 bebidas y 1 postre a elegir.</p>
+                        <span class="tamanos"><strong>Tamaños:</strong> Chico, Mediano, Grande</span>
+                        <p class="precio">Precio: $490.00 MXN</p>
+                    </article>
+                </div>
+            </article>
+        </section>
+
+        <!-- SECCIÓN 3: Galería [1, 3] -->
+        <section id="galeria" class="seccion-galeria">
+            <h2>Galería del Restaurante</h2>
+            <div class="contenedor-flexible">
+                <section class="tarjeta-galeria">
+                    <img src="imagenes/amigdala.jpg" alt="Instalaciones del restaurante">
+                </section>
+                <section class="tarjeta-galeria">
+                    <img src="imagenes/blood.jpg" alt="Platillos destacados">
+                </section>
+                <section class="tarjeta-galeria">
+                    <img src="imagenes/borne.jpg" alt="Eventos especiales">
+                </section>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: Promociones [1, 2] -->
+        <section id="promociones" class="seccion-promociones">
+            <h2>Promociones Especiales</h2>
+            <article class="promocion-item">
+                <h3>Descuento de Temporada</h3>
+                <p>Recibe 20% de descuento en el total de tu consumo al ordenar de martes a jueves.</p>
+            </article>
+            <article class="promocion-item">
+                <h3>Celebración de Cumpleaños</h3>
+                <p>Obtén un postre de la casa sin costo al presentar tu identificación oficial.</p>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Pie de página con datos institucionales y derechos de autor [1] -->
+    <footer id="pie-pagina">
+        <p>Materia: Programación Web | Equipo de Desarrollo No. 1</p>
+        <p>&copy; 2026 Sabor & Tradición. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
